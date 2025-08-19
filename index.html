@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teoría Musical</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Teoría Musical</h1>
+      <nav>
+        <ul>
+          <li><a href="#introduccion">Introducción</a></li>
+          <li><a href="#notas">Notas Musicales</a></li>
+          <li><a href="#escalas">Escalas</a></li>
+          <li><a href="#acordes">Acordes</a></li>
+          <li><a href="#actividad">Actividad</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="introduccion">
+        <h2>¿Qué es la teoría musical?</h2>
+        <p>
+          La teoría musical es el estudio de los elementos fundamentales de la
+          música, como el ritmo, la melodía, la armonía y la notación musical.
+          Nos permite entender cómo se construye la música y cómo interpretarla
+          correctamente.
+        </p>
+      </section>
+
+      <section id="notas">
+        <h2>Notas Musicales</h2>
+        <p>
+          Las notas musicales son los sonidos básicos en la música occidental.
+          Son: Do, Re, Mi, Fa, Sol, La, Si. Estas notas pueden representarse en
+          un pentagrama mediante figuras musicales.
+        </p>
+      </section>
+
+      <section id="escalas">
+        <h2>Escalas Musicales</h2>
+        <p>
+          Una escala musical es una sucesión ordenada de notas. La escala mayor
+          es una de las más utilizadas y sigue el patrón: tono, tono, semitono,
+          tono, tono, tono, semitono.
+        </p>
+      </section>
+
+      <section id="acordes">
+        <h2>Acordes</h2>
+        <p>
+          Los acordes están formados por varias notas que suenan al mismo
+          tiempo. Un acorde mayor básico se forma con la tónica, la tercera
+          mayor y la quinta justa.
+        </p>
+      </section>
+
+      <section id="actividad">
+        <h2>Actividad: Ordena las notas musicales</h2>
+        <p>Arrastra y suelta las notas para ordenarlas de forma ascendente:</p>
+        <ul id="nota-lista" class="draggable-list">
+          <!-- Las notas se generarán desde JS -->
+        </ul>
+        <button id="verificar-btn">Verificar orden</button>
+        <button id="reiniciar-btn">🔄 Reiniciar</button>
+        <p id="resultado"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Teoría Musical. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
